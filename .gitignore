@@ -1,0 +1,6 @@
+*.jsonl
+*.safetensors
+.env
+.venv/
+__pycache__/
+resultats/
